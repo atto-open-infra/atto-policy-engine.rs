@@ -1,0 +1,9 @@
+[package]
+name = "atto-durable-release"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+rusqlite = { version = "=0.32.1", features = ["bundled"] }
+ed25519-dalek = "=2.1.1"
+[dev-dependencies]
+tempfile = "3"
